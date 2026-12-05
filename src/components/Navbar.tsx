@@ -10,6 +10,7 @@ export let lenis: Lenis | null = null;
 
 const MOBILE_LINKS = [
   { href: "#about", label: "About" },
+  { href: "#career", label: "Career" },
   { href: "#work", label: "Work" },
   { href: "#certifications", label: "Certs" },
   { href: "#contact", label: "Contact" },
@@ -192,6 +193,11 @@ const Navbar = () => {
           <li>
             <a data-href="#about" href="#about">
               <HoverLinks text="ABOUT" />
+            </a>
+          </li>
+          <li>
+            <a data-href="#career" href="#career">
+              <HoverLinks text="CAREER" />
             </a>
           </li>
           <li>

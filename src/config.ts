@@ -35,13 +35,28 @@ export const config = {
     },
     about: {
         title: "About Me",
-        description: "I am a Full Stack Software Engineer and AI Engineer with 3+ years of experience designing and shipping scalable web applications and intelligent systems end-to-end — from architecture through deployment. I specialize in building robust SaaS products and AI-powered workflows, with hands-on expertise across React, TypeScript, Node.js, and modern LLM integrations. Adept at applying strong RESTful API design and Object-Oriented Programming principles, I thrive on solving complex technical challenges to deliver seamless, high-performance user experiences from initial concept to final deployment."
+        description: "I am an AI Engineer and Full Stack Developer who turns ambitious ideas into intelligent products people love to use. With 3+ years of experience, I design and ship production AI systems: LLM agents, retrieval pipelines, and automation workflows that cut manual work by up to 70%, all wrapped in fast, polished web and mobile apps built with React, Next.js, TypeScript, and Node.js. Most recently, my team was crowned Grand Champion and won Best AI Innovation at the AIdeathon, the biggest AI hackathon at Batangas State University. If you need AI that ships, scales, and delivers real results, let's build it together."
     },
     experiences: [
         {
+            position: "AI Hackathon Grand Champion",
+            company: "AIdeathon · Batangas State University",
+            period: "December 2026",
+            location: "Alangilan, Batangas City",
+            description: "Won two of the top honors at Tech Connect: SYNC AIdeathon, the biggest AI hackathon at Batangas State University: Grand Champion and Best AI Innovation. With Team Paty, I built LearnShift, a mobile app that catches doomscrolling the moment it starts and turns it into a 45 second lesson on the exact skill a student is missing. Powered by adaptive Bayesian Knowledge Tracing and a bilingual Gemini tutor that checks its own math, it took the top spot for innovation, technical depth, and real world impact.",
+            responsibilities: [
+                "Crowned Grand Champion of Tech Connect: SYNC AIdeathon, the flagship AI hackathon of the BatStateU College of Informatics and Computing Sciences",
+                "Awarded Best AI Innovation for creativity, technical ingenuity, and an innovative use of artificial intelligence",
+                "Built LearnShift under hackathon time pressure: React Native and Expo app, Supabase backend with row level security, and Gemini powered Edge Functions",
+                "Designed adaptive quizzes with Bayesian Knowledge Tracing and a bilingual (English and Filipino) AI tutor that verifies its own answers",
+                "Pitched the product to judges from the Center for AI and Smart Technologies and the Center for Technopreneurship and Innovation"
+            ],
+            technologies: ["React Native", "Expo", "TypeScript", "Supabase", "Gemini AI", "Edge Functions", "Bayesian Knowledge Tracing"]
+        },
+        {
             position: "Full Stack Developer Intern",
             company: "Certicode",
-            period: "July 2026 - Present",
+            period: "July 2026 - November 2026",
             location: "Remote",
             description: "Contributing to Vetmates — a large-scale, full-stack platform redefining veterinary care for pet owners across the Philippines. Building and integrating core features across the web application and mobile app, including verified vet booking, digital medical record tracking, and a trusted pet community hub — delivering seamless, compassionate experiences for every pet and their owner.",
             responsibilities: [
@@ -181,6 +196,26 @@ export const config = {
             credentialUrl: "/images/certificates/accenture-academy.webp",
             description: "Certificate of Completion for successfully completing the Accenture Technology Academy training program in Back End and Front End Development.",
             skills: ["Full Stack", "Front End", "Back End", "Enterprise Architecture"]
+        },
+        {
+            id: "aideathon-best-ai-innovation-2026",
+            title: "Best AI Innovation · Tech Connect: SYNC AIdeathon",
+            issuer: "Batangas State University · CICS",
+            date: "December 2026",
+            image: "/images/certificates/aideathon-best-ai-innovation.webp",
+            credentialUrl: "/images/certificates/aideathon-best-ai-innovation.webp",
+            description: "Certificate of Recognition awarded to Team Paty as the Best AI Innovation in the Tech Connect: SYNC AIdeathon, an AI Hackathon Challenge, for exceptional creativity, technical ingenuity, and innovative use of artificial intelligence.",
+            skills: ["AI Innovation", "Gemini AI", "React Native", "Supabase", "Product Pitching"]
+        },
+        {
+            id: "aideathon-champion-2026",
+            title: "Grand Champion · Tech Connect: SYNC AIdeathon",
+            issuer: "Batangas State University · CICS",
+            date: "December 2026",
+            image: "/images/certificates/aideathon-champion.webp",
+            credentialUrl: "/images/certificates/aideathon-champion.webp",
+            description: "Certificate of Recognition awarded to Team Paty as the Champion of the Tech Connect: SYNC AIdeathon, an AI Hackathon Challenge, for exceptional innovation, technical excellence, and a compelling AI driven solution to real world challenges.",
+            skills: ["AI Engineering", "Hackathon", "Mobile Development", "LLM Integration", "Teamwork"]
         },
         {
             id: "udemy-bootcamp-2026",
