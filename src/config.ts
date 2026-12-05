@@ -159,7 +159,7 @@ export const config = {
             title: "LearnShift",
             category: "Mobile / AI & EdTech",
             technologies: "React Native, Expo, TypeScript, Supabase, Edge Functions, Gemini AI, Expo Push",
-            image: "/images/learnshift-logo.png",
+            image: "/images/learnshift-logo-v2.png",
             description: "Built LearnShift for the AIdeathon: Tech Connect SYNC — a mobile app that detects when screen time turns into doomscrolling and turns that moment into a 45-second lesson on the exact skill the student is missing. Features adaptive quizzes with Bayesian Knowledge Tracing, a bilingual Gemini tutor (English and Filipino) that checks its own math, streaks and rewards, and offline-first sync. One app serves students, guardians (habit summaries, bedtime controls), and teachers (live mastery heatmaps), with privacy enforced by Supabase row-level security.",
             github: "https://github.com/janveryuu/LEARNSHIFT"
         }
